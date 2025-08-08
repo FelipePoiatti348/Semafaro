@@ -1,0 +1,65 @@
+/* Define a fonte padrão da página como sans-serif */
+body {
+  font-family: sans-serif; /* Tipo de fonte */
+}
+
+/* Layout principal: elementos lado a lado centralizados com espaçamento */
+.container {
+  display: flex;              /* Coloca os filhos (botões, semáforo, iniciar) em linha */
+  justify-content: center;    /* Centraliza horizontalmente */
+  align-items: center;        /* Alinha verticalmente */
+  gap: 50px;                  /* Espaço entre os elementos */
+  margin-top: 50px;           /* Espaço superior da página */
+}
+
+/* Estilização da área dos botões manuais (Stop, Slow, Go) */
+#controlPanel {
+  text-align: center;         /* Centraliza o conteúdo dentro do painel */
+}
+
+/* Estilização do semáforo */
+#traffic-light {
+  height: 550px;              /* Altura do semáforo */
+  width: 200px;               /* Largura do semáforo */
+  background-color: #333;   /* Cor de fundo escura (cinza quase preto) */
+  border-radius: 40px;        /* Cantos arredondados */
+  padding: 20px;              /* Espaço interno */
+}
+
+/* Estilo das "luzes" do semáforo */
+.bulb {
+  height: 150px;              /* Altura da luz */
+  width: 150px;               /* Largura da luz */
+  background-color: #111;     /* Cor de fundo inicial (apagada) */
+  border-radius: 50%;         /* Torna o formato circular */
+  margin: 25px auto;          /* Espaço entre luzes + centraliza horizontalmente */
+  transition: background 500ms; /* Suaviza a troca de cor com transição */
+}
+
+/* Estilo base para os botões manuais */
+.button {
+  background-color: gray;     /* Cor de fundo do botão */
+  color: white;               /* Cor do texto */
+  border-radius: 10px;        /* Arredonda as bordas */
+  padding: 20px;              /* Espaçamento interno */
+  text-align: center;         /* Centraliza o texto */
+  margin: 30px 0;             /* Espaço acima e abaixo */
+  cursor: pointer;            /* Muda o cursor ao passar por cima (mãozinha) */
+}
+
+/* Estilo do bloco que contém o botão iniciar/parar */
+#startControl {
+  text-align: center;         /* Centraliza o botão dentro do contêiner */
+}
+
+/* Estilo do botão iniciar/parar */
+.button-start {
+  background-color: gray;     /* Cor de fundo */
+  color: white;               /* Cor do texto */
+  border-radius: 10px;        /* Bordas arredondadas */
+  padding: 20px 40px;         /* Espaçamento interno maior (mais largo) */
+  font-size: 20px;            /* Tamanho do texto maior */
+  cursor: pointer;            /* Cursor em forma de mão */
+  border: none;               /* Remove borda padrão do botão */
+  text-align: center;         /* Centraliza texto dentro do botão */
+}

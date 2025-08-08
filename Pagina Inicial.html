@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semafaro</title>
+      <link rel="stylesheet" href="style.css"> <!-- Estilo da pagina -->
+</head>
+<body>
+
+<div class="container">  <!-- Container principal que agrupa tudo -->
+
+  <!-- Botões manuais (Stop, Slow, Go) -->
+  <div id="controlPanel">
+    <h1 id="stopButton" class="button">Stop</h1> <!-- Botão para acender o vermelho -->
+    <h1 id="slowButton" class="button">Slow</h1> <!-- Botão para acender o amarelo -->
+    <h1 id="goButton" class="button">Go</h1>     <!-- Botão para acender o verde -->
+  </div>
+
+  <!-- Estrutura do semáforo com 3 luzes -->
+  <div id="traffic-light">
+    <div id="stopLight" class="bulb"></div>  <!-- Luz vermelha -->
+    <div id="slowLight" class="bulb"></div>  <!-- Luz amarela -->
+    <div id="goLight" class="bulb"></div>    <!-- Luz verde -->
+  </div>
+
+  <!-- Botão que inicia ou para o semáforo automático -->
+  <div id="startControl">
+    <button id="toggleButton" class="button-start">Iniciar</button>
+  </div>
+
+</div>
+
+<script src="js.js"></script>  <!-- Script JavaScript externo que controla o semáforo -->
+</body>
+</html>
